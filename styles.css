@@ -164,11 +164,12 @@
   }
   .hero-name .line2 {
     color: transparent;
-    -webkit-text-stroke: 1px rgba(255,255,255,0.25);
+    -webkit-text-stroke: 1.5px rgba(255,255,255,0.5);
     font-size: 0.62em;
     white-space: nowrap;
   }
   .hero-name .accent-word {
+    margin-left: 0.22em;
     color: var(--accent);
     -webkit-text-stroke: 0;
     white-space: nowrap;
@@ -402,6 +403,7 @@
   }
   .project-card:hover::after { height: 100%; }
   .project-card:hover { background: rgba(255,255,255,0.025); }
+  .project-card.wide { grid-column: span 2; }
 
   .proj-num {
     font-size: 10px; color: var(--muted);
@@ -568,6 +570,7 @@
       margin-bottom: 2rem;
     }
     .projects-grid { grid-template-columns: 1fr; }
+    .project-card.wide { grid-column: span 1; }
     .bento-cell,
     .project-card,
     .contact-cell {
