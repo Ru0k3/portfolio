@@ -403,7 +403,7 @@
   }
   .project-card:hover::after { height: 100%; }
   .project-card:hover { background: rgba(255,255,255,0.025); }
-  .project-card.wide { grid-column: span 2; }
+  .project-card.wide { grid-column: 1 / -1; }
 
   .proj-num {
     font-size: 10px; color: var(--muted);
@@ -570,7 +570,6 @@
       margin-bottom: 2rem;
     }
     .projects-grid { grid-template-columns: 1fr; }
-    .project-card.wide { grid-column: span 1; }
     .bento-cell,
     .project-card,
     .contact-cell {
