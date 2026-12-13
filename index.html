@@ -17,7 +17,7 @@
 <title>Venkata Rama Krishna Dulam (Ru0k3)</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;700;900&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,400;0,500;0,700;0,900;1,900&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
 <script type="application/ld+json">
 {
@@ -35,104 +35,121 @@
 </script>
 </head>
 <body>
-<div class="layout">
-  <header class="rail">
-    <p class="rail-top">Amritapuri, Kerala</p>
-    <h1>Venkata Rama<br>Krishna Dulam</h1>
-    <p class="handle">Ru0k3 on GitHub</p>
-    <p class="rail-note">2nd year BTech CSE (AI) at Amrita Vishwa Vidyapeetham. I work on AI agents and Android security. Most of my recent work is open source, so the links below are the proof.</p>
+
+<header class="hero">
+  <div class="hero-top">
+    <span>Ru0k3</span>
+    <span>Amritapuri, Kerala</span>
+    <span>BTech CSE (AI), Amrita</span>
+  </div>
+  <h1>
+    <span class="line"><span>Venkata</span></span>
+    <span class="line"><span>Rama <em>Krishna</em></span></span>
+    <span class="line"><span>Dulam</span></span>
+  </h1>
+  <div class="hero-bottom">
+    <p>I work on AI agents and Android security. Most of my recent work is open source, so the links below are the proof.</p>
     <nav aria-label="Contact">
       <a href="https://github.com/Ru0k3">GitHub</a>
       <a href="https://www.linkedin.com/in/venkata-rama-krishna-dulam-302637378/">LinkedIn</a>
       <a href="Resume.pdf" download>Resume (PDF)</a>
       <button type="button" id="copy-email" data-email="ramakrishnadulam10@gmail.com">Copy my email</button>
-      <p class="copy-status" id="copy-status" role="status" aria-live="polite"></p>
+      <span class="copy-status" id="copy-status" role="status" aria-live="polite"></span>
     </nav>
-  </header>
+  </div>
+  <dl class="hero-stats">
+    <div><dt>20</dt><dd>merged pull requests to Soup, Sep-Dec 2026</dd></div>
+    <div><dt>8</dt><dd>merged pull requests in the SoupZero project, 1 month</dd></div>
+    <div><dt>7</dt><dd>months of Android pentesting with Team bi0s</dd></div>
+  </dl>
+</header>
 
-  <main>
-    <section aria-labelledby="work-heading">
-      <h2 id="work-heading">Work</h2>
-      <ol class="index">
-        <li>
-          <span class="year">2026</span>
-          <div>
-            <h3><a href="https://github.com/MakazhanAlpamys/Soup">Soup <span class="arrow" aria-hidden="true">-&gt;</span></a></h3>
-            <p>20 of my pull requests were merged between Sep and Dec 2026. Evaluation comparisons, model-card reporting, and CI that works from forks. I was also part of the SoupZero project for 1 month. 8 merged pull requests there, in Rust, TypeScript, and Python.</p>
-          </div>
-          <span class="count">20 merged</span>
-        </li>
-        <li>
-          <span class="year">2026</span>
-          <div>
-            <h3><a href="https://github.com/amfoss/MAYDAY">MAYDAY <span class="arrow" aria-hidden="true">-&gt;</span></a></h3>
-            <p>A Kubernetes operator I built with amFOSS. It watches ephemeral storage pressure on selected Pods, checkpoints app data to Rook-managed Ceph before an eviction, and deletes old data only after the checkpoint is saved and the app has approved it. Merged to main.</p>
-          </div>
-          <span class="count">Go</span>
-        </li>
-        <li>
-          <span class="year">2025-26</span>
-          <div>
-            <h3>Team bi0s</h3>
-            <p>Android pentesting for 7 months. APK inspection, Flutter reverse engineering, and writeups of what I found. I used JADX, Frida, Objection, Reflutter, and Ghidra most weeks.</p>
-          </div>
-          <span class="count">7 months</span>
-        </li>
-        <li>
-          <span class="year">2026</span>
-          <div>
-            <h3><a href="https://github.com/Ru0k3/MailDM">MailDM <span class="arrow" aria-hidden="true">-&gt;</span></a></h3>
-            <p>Reads Gmail with read-only access and sends a summary to Discord at a time that suits each user. It cannot send, delete, or archive mail. I built it because I wanted a morning summary without handing a tool my whole inbox.</p>
-          </div>
-          <span class="count">TypeScript</span>
-        </li>
-        <li>
-          <span class="year">2026</span>
-          <div>
-            <h3><a href="https://github.com/Ru0k3/provider-neutral-agent-launch">Agent Launch <span class="arrow" aria-hidden="true">-&gt;</span></a></h3>
-            <p>A FastAPI service that keeps the model provider separate from the rest of the app. Streaming responses, Redis state, per-tenant rate limits, API-key auth, and Prometheus metrics. The point was simple. Swapping providers should not mean rewriting the service.</p>
-          </div>
-          <span class="count">FastAPI</span>
-        </li>
-        <li>
-          <span class="year">2026</span>
-          <div>
-            <h3><a href="https://github.com/Ru0k3/DexProbe">DexProbe <span class="arrow" aria-hidden="true">-&gt;</span></a></h3>
-            <p>One pipeline for the mobile-security checks I kept running by hand. APK inspection, Flutter unpacking, decompilation, and a score at the end that I can compare across runs.</p>
-          </div>
-          <span class="count">Python</span>
-        </li>
-        <li>
-          <span class="year">2026</span>
-          <div>
-            <h3><a href="https://github.com/Ru0k3">Smaller open-source work <span class="arrow" aria-hidden="true">-&gt;</span></a></h3>
-            <p>NVIDIA NIM embedding support in Cognee. A CI fix in Headroom so a uv-installed binary is found properly. A sample MCP app for NitroStack. Small patches, all merged or submitted in public.</p>
-          </div>
-          <span class="count">various</span>
-        </li>
-      </ol>
-    </section>
+<main>
+  <section class="work" aria-labelledby="work-heading">
+    <h2 id="work-heading">Work</h2>
+    <ol class="index">
+      <li>
+        <span class="num" aria-hidden="true">01</span>
+        <div class="entry">
+          <p class="meta">2026 / Open source</p>
+          <h3><a href="https://github.com/MakazhanAlpamys/Soup">Soup</a></h3>
+          <p>20 of my pull requests were merged between Sep and Dec 2026. Evaluation comparisons, model-card reporting, and CI that works from forks. I was also part of the SoupZero project for 1 month. 8 merged pull requests there, in Rust, TypeScript, and Python.</p>
+        </div>
+      </li>
+      <li>
+        <span class="num" aria-hidden="true">02</span>
+        <div class="entry">
+          <p class="meta">2026 / Kubernetes, Go</p>
+          <h3><a href="https://github.com/amfoss/MAYDAY">MAYDAY</a></h3>
+          <p>A Kubernetes operator I built with amFOSS. It watches ephemeral storage pressure on selected Pods, checkpoints app data to Rook-managed Ceph before an eviction, and deletes old data only after the checkpoint is saved and the app has approved it. Merged to main.</p>
+        </div>
+      </li>
+      <li>
+        <span class="num" aria-hidden="true">03</span>
+        <div class="entry">
+          <p class="meta">2025-26 / Android security</p>
+          <h3>Team bi0s</h3>
+          <p>Android pentesting for 7 months. APK inspection, Flutter reverse engineering, and writeups of what I found. I used JADX, Frida, Objection, Reflutter, and Ghidra most weeks.</p>
+        </div>
+      </li>
+      <li>
+        <span class="num" aria-hidden="true">04</span>
+        <div class="entry">
+          <p class="meta">2026 / TypeScript</p>
+          <h3><a href="https://github.com/Ru0k3/MailDM">MailDM</a></h3>
+          <p>Reads Gmail with read-only access and sends a summary to Discord at a time that suits each user. It cannot send, delete, or archive mail. I built it because I wanted a morning summary without handing a tool my whole inbox.</p>
+        </div>
+      </li>
+      <li>
+        <span class="num" aria-hidden="true">05</span>
+        <div class="entry">
+          <p class="meta">2026 / FastAPI</p>
+          <h3><a href="https://github.com/Ru0k3/provider-neutral-agent-launch">Agent Launch</a></h3>
+          <p>A FastAPI service that keeps the model provider separate from the rest of the app. Streaming responses, Redis state, per-tenant rate limits, API-key auth, and Prometheus metrics. The point was simple. Swapping providers should not mean rewriting the service.</p>
+        </div>
+      </li>
+      <li>
+        <span class="num" aria-hidden="true">06</span>
+        <div class="entry">
+          <p class="meta">2026 / Python</p>
+          <h3><a href="https://github.com/Ru0k3/DexProbe">DexProbe</a></h3>
+          <p>One pipeline for the mobile-security checks I kept running by hand. APK inspection, Flutter unpacking, decompilation, and a score at the end that I can compare across runs.</p>
+        </div>
+      </li>
+      <li>
+        <span class="num" aria-hidden="true">07</span>
+        <div class="entry">
+          <p class="meta">2026 / Various</p>
+          <h3><a href="https://github.com/Ru0k3">Smaller open-source work</a></h3>
+          <p>NVIDIA NIM embedding support in Cognee. A CI fix in Headroom so a uv-installed binary is found properly. A sample MCP app for NitroStack. Small patches, all merged or submitted in public.</p>
+        </div>
+      </li>
+    </ol>
+  </section>
 
-    <section aria-labelledby="tools-heading">
-      <h2 id="tools-heading">Tools I actually use</h2>
-      <dl class="tools">
-        <div><dt>Languages</dt><dd>Python, Rust, TypeScript, Go, Java, C</dd></div>
-        <div><dt>AI work</dt><dd>LangGraph, LangChain, RAG, MCP, FastMCP, agent evaluation</dd></div>
-        <div><dt>Systems</dt><dd>Linux, Kubernetes, FastAPI, Redis, Prometheus, CI/CD</dd></div>
-        <div><dt>Security</dt><dd>JADX, Frida, Objection, Reflutter, Ghidra, GDB</dd></div>
-      </dl>
-    </section>
+  <section class="tools-band" aria-labelledby="tools-heading">
+    <h2 id="tools-heading">Tools I actually use</h2>
+    <dl class="tools">
+      <div><dt>Languages</dt><dd>Python, Rust, TypeScript, Go, Java, C</dd></div>
+      <div><dt>AI work</dt><dd>LangGraph, LangChain, RAG, MCP, FastMCP, agent evaluation</dd></div>
+      <div><dt>Systems</dt><dd>Linux, Kubernetes, FastAPI, Redis, Prometheus, CI/CD</dd></div>
+      <div><dt>Security</dt><dd>JADX, Frida, Objection, Reflutter, Ghidra, GDB</dd></div>
+    </dl>
+  </section>
 
-    <section aria-labelledby="about-heading">
-      <h2 id="about-heading">About</h2>
-      <p>I am in my second year at Amrita. Outside class I contribute to open source and work with amFOSS and bi0s. Summer Analytics 2026 put me in the top 10% for the certificate of excellence. I also finished the Google Cohort 3 labs on Hack2Skill and scored 10/10 on the quizzes.</p>
-      <p>If you are hiring for AI engineering work, or you want to talk about Soup, MAYDAY, or Android security, email me. I read everything that comes in.</p>
-    </section>
-  </main>
-</div>
+  <section class="about" aria-labelledby="about-heading">
+    <h2 id="about-heading">About</h2>
+    <div class="about-cols">
+      <p>I am in my second year at Amrita. Outside class I contribute to open source and work with amFOSS and bi0s.</p>
+      <p>Summer Analytics 2026 put me in the top 10% for the certificate of excellence. I also finished the Google Cohort 3 labs on Hack2Skill and scored 10/10 on the quizzes.</p>
+    </div>
+    <p class="big-mail">Hiring for AI engineering work?<br><a href="mailto:ramakrishnadulam10@gmail.com">ramakrishnadulam10@gmail.com</a></p>
+    <p class="about-note">Or write about Soup, MAYDAY, or Android security. I read everything that comes in.</p>
+  </section>
+</main>
 
 <footer>
-  <p>Venkata Rama Krishna Dulam, Amritapuri. <a href="mailto:ramakrishnadulam10@gmail.com">ramakrishnadulam10@gmail.com</a></p>
+  <p>Venkata Rama Krishna Dulam, Amritapuri</p>
   <p>Hand-written HTML and CSS. No framework.</p>
 </footer>
 <script src="script.js"></script>
