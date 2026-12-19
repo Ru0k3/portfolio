@@ -327,8 +327,9 @@ function penTo(docX, docY, lift){ pen.tx = docX; pen.ty = docY - window.scrollY;
 
 /* ===== hero word: real nib on canvas ===== */
 const WORD = {
- main:"14,212 40,190 62,140 72,116 69,170 64,232 59,284 66,236 71,176 76,146 96,122 122,119 137,142 131,176 109,197 88,199 102,182 134,150 168,122 197,118 215,135 212,166 193,192 168,201 153,190 162,163 186,140 220,122 252,112 266,124 263,158 250,196 244,214 257,194 282,150 302,112 314,86 313,122 306,168 300,200 314,196 338,160 362,124 384,82 400,60 410,88 400,148 388,194 382,214 398,186 426,138 452,120 450,158 438,196 428,214 440,190 466,148 490,118 514,112 528,128 524,162 506,190 482,200 468,188 478,158 504,132 536,116 556,124 553,156 542,196 540,214 554,190 574,122 590,70 603,62 607,104 598,164 590,201 578,190 590,162 612,138 626,152 620,188 616,202 634,176 654,144 674,118 694,126 699,156 687,190 664,202 650,185 659,150 682,126 700,112",
+ main:"14,212 40,190 62,140 72,116 69,170 64,232 59,284 66,236 71,176 76,146 96,122 122,119 137,142 131,176 109,197 88,199 102,182 134,150 168,122 197,118 215,135 212,166 193,192 168,201 153,190 162,163 186,140 220,122 252,112 266,124 263,158 250,196 244,214 257,194 282,150 302,112 314,86 313,122 306,168 300,200 314,196 338,160 362,124 384,82 400,60 410,88 400,148 388,194 382,214 398,186 426,138 452,120 450,158 438,196 428,214 440,190 466,148 490,118 514,112 528,128 524,162 506,190 482,200 468,188 478,158 504,132 536,116 556,124 553,156 542,196 540,214 554,190 578,118 592,64 600,58 602,102 596,164 590,201 578,190 590,162 612,138 626,152 620,188 616,202 634,176 654,144 674,118 694,126 699,156 687,190 664,202 650,185 659,150 682,126 700,112",
  cross:"296,96 318,92 343,90",
+ fcross:"370,154 396,147 422,142",
  dot:"563,85 566,90 569,95",
  swoosh:"700,112 726,140 724,180 706,224 640,252 520,262 400,260 290,252 200,240 150,232"};
 const parsePts = s => s.trim().split(/\s+/).map(p=>{const [x,y]=p.split(",").map(Number);return {x,y};});
@@ -357,6 +358,7 @@ function spline(pts, step=1.4){
 const strokes = [
   {pts:spline(parsePts(WORD.main)), nib:10.5, dur:3300, blobs:true},
   {pts:spline(parsePts(WORD.cross)), nib:9, dur:350, blobs:false},
+  {pts:spline(parsePts(WORD.fcross)), nib:6, dur:200, blobs:false},
   {pts:spline(parsePts(WORD.dot)), nib:10, dur:140, blobs:false},
   {pts:spline(parsePts(WORD.swoosh)), nib:5, dur:1000, blobs:false}];
 const wordCanvas = $("#wordCanvas"), wctx = wordCanvas.getContext("2d");
@@ -552,7 +554,7 @@ function applyPieces(force){
     if(p>0 && p<1) tip=pc.tip(p);
     else if(p>=1) restPoint={...pc.end,lift:true};
   });
-  if(!restPoint) restPoint={...wordToDoc({x:38,y:282}),lift:true};
+  if(!restPoint) restPoint={x:Math.max(74,wordToDoc({x:-34,y:276}).x),y:wordToDoc({x:-34,y:276}).y,lift:true};
   return tip;
 }
 
@@ -576,7 +578,7 @@ function finishIntro(instant){
   fadeInHero();
   if(!piecesBuilt) buildPieces(false);
   virtual=virtualTarget(); applyPieces(true);
-  const rest=wordToDoc({x:38,y:282}); penTo(rest.x,rest.y,true);
+  const rest=wordToDoc({x:-34,y:276}); penTo(Math.max(74,rest.x),rest.y,true);
   if(instant){ pen.x=pen.tx; pen.y=pen.ty; }
 }
 function introFrame(now){
