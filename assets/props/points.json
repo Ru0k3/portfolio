@@ -1,0 +1,21 @@
+{
+  "pen": {
+    "tip": {
+      "x": 24,
+      "y": 876
+    },
+    "width": 819,
+    "height": 893,
+    "axisAngleDeg": -48.5
+  },
+  "bottle": {
+    "mouth": {
+      "cx": 305,
+      "cy": 310,
+      "rx": 215,
+      "ry": 215
+    },
+    "width": 613,
+    "height": 619
+  }
+}
