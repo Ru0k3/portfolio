@@ -1,0 +1,14 @@
+# Krishna (Ru0k)
+
+> LLM post-training and evals. 20 merged PRs to Soup (open-source LLM training CLI), Sep-Dec 2026. B.Tech CSE (AI), Amrita Vishwa Vidyapeetham, Amritapuri. CGPA 9.16.
+
+## Work
+- Soup: https://github.com/MakazhanAlpamys/Soup
+- MAYDAY (Kubernetes operator): https://github.com/amfoss/MAYDAY
+- MailDM: https://github.com/Ru0k3/MailDM
+- DexProbe: https://github.com/Ru0k3/DexProbe
+
+## Contact
+- Email: ramakrishnadulam10@gmail.com
+- GitHub: https://github.com/Ru0k3
+- LinkedIn: https://www.linkedin.com/in/venkata-rama-krishna-dulam-302637378/
