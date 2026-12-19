@@ -620,10 +620,12 @@ function introFrame(now){
   if(t<700){ const p=easeIO(seg(0,700)), target=hiPoint(0);
     penTo(innerWidth+160+(target.x-innerWidth-160)*p, 240+(target.y-240)*p - Math.sin(p*Math.PI)*30, true);
   } else if(t<1800){ const p=seg(700,1800);
-    const n=Math.floor(p*hiChars.length);
+    const n=Math.ceil(p*hiChars.length);
     hiChars.forEach((c,i)=>{ if(i<n){c.style.opacity=1; if(!c.dataset.coloured){c.style.color=heroInk;c.dataset.coloured="1";}} });
     const pt=hiPoint(p); penTo(pt.x,pt.y+Math.sin(p*30)*2,false);
-  } else if(t<2250){ const p=easeIO(seg(1800,2250));
+  } else if(t<2250){ hiChars.forEach(c=>{c.style.opacity=1;
+      if(!c.dataset.coloured){c.style.color=heroInk;c.dataset.coloured="1";}});
+    const p=easeIO(seg(1800,2250));
     const a=hiPoint(1), b=wordToDoc(strokes[0].pts[0]);
     penTo(a.x+(b.x-a.x)*p, a.y+(b.y-a.y)*p-Math.sin(p*Math.PI)*28, true);
   } else {
